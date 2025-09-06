@@ -12,3 +12,17 @@ https://cmake.org/cmake/help/v3.28/
 | -Wextra | Add warnings: Unused parameters, comparing signed/unsigned, missing field initializers |
 | -pedantic | Enforce stric adherence to the C++ standard |
 | -pedantic-errors | If warnings do not provide enough constraint |
+
+## Usage:
+### Compiling the project for the first time:
+```
+mkdir Debug
+cd Debug
+cmake -DCMAKE_BUILD_TYPE=Debug ..
+make
+```
+### Compiling & running the project again:
+```
+make
+./Roguelike
+```
