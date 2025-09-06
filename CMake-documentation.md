@@ -1,3 +1,6 @@
+# Study:
+https://www.youtube.com/watch?v=ffwB60oKr-w&list=PL8i3OhJb4FNV10aIZ8oF0AA46HgA2ed8g&index=2
+
 ## Compilation Options:
 
 | Flag | Description |
