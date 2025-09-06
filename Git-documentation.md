@@ -1,4 +1,4 @@
-## New Project
+## Commands
 
 | Command | Description |
 | - | - |
@@ -10,3 +10,4 @@
 | git commit -m <msg> | Make new commit with specific message on the command line |
 | git commit | Open editor specified to add commit message |
 
+## Specific Cases
