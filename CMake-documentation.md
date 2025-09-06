@@ -16,12 +16,18 @@ https://cmake.org/cmake/help/v3.28/
 ## Usage:
 ### Compiling the project for the first time:
 ```
-mkdir Debug
-cd Debug
-cmake -DCMAKE_BUILD_TYPE=Debug ..
+mkdir debug
+cd debug
+cmake -DCMAKE_BUILD_TYPE=debug ..
 make
 ```
-### Compiling & running the project again:
+
+If we want to run the program with fsanitize, there is a custom build type for that
+```
+cmake -DCMAKE_BUILD_TYPE=fsan ..
+```
+
+### Recompiling & running the project again:
 ```
 make
 ./Roguelike
